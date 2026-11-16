@@ -1,0 +1,2310 @@
+{
+    "displayFieldName": "FULLADDR",
+    "fieldAliases": {
+        "OBJECTID": "OBJECTID",
+        "FULLADDR": "FULLADDR",
+        "STATUS": "STATUS",
+        "POINTTYPE": "POINTTYPE",
+        "ADDRNUM": "ADDRNUM",
+        "UNITID": "UNITID",
+        "PREDIR": "PREDIR",
+        "STREETNAME": "STREETNAME",
+        "STREETSUFFIX": "STREETSUFFIX",
+        "POSTDIR": "POSTDIR",
+        "CITY": "CITY",
+        "STATE": "STATE",
+        "ZIP5": "ZIP5",
+        "ZIP4": "ZIP4"
+    },
+    "geometryType": "esriGeometryPoint",
+    "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+    },
+    "fields": [
+        {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "alias": "OBJECTID"
+        },
+        {
+            "name": "FULLADDR",
+            "type": "esriFieldTypeString",
+            "alias": "FULLADDR",
+            "length": 250
+        },
+        {
+            "name": "STATUS",
+            "type": "esriFieldTypeString",
+            "alias": "STATUS",
+            "length": 30
+        },
+        {
+            "name": "POINTTYPE",
+            "type": "esriFieldTypeString",
+            "alias": "POINTTYPE",
+            "length": 30
+        },
+        {
+            "name": "ADDRNUM",
+            "type": "esriFieldTypeString",
+            "alias": "ADDRNUM",
+            "length": 20
+        },
+        {
+            "name": "UNITID",
+            "type": "esriFieldTypeString",
+            "alias": "UNITID",
+            "length": 10
+        },
+        {
+            "name": "PREDIR",
+            "type": "esriFieldTypeString",
+            "alias": "PREDIR",
+            "length": 5
+        },
+        {
+            "name": "STREETNAME",
+            "type": "esriFieldTypeString",
+            "alias": "STREETNAME",
+            "length": 40
+        },
+        {
+            "name": "STREETSUFFIX",
+            "type": "esriFieldTypeString",
+            "alias": "STREETSUFFIX",
+            "length": 10
+        },
+        {
+            "name": "POSTDIR",
+            "type": "esriFieldTypeString",
+            "alias": "POSTDIR",
+            "length": 5
+        },
+        {
+            "name": "CITY",
+            "type": "esriFieldTypeString",
+            "alias": "CITY",
+            "length": 50
+        },
+        {
+            "name": "STATE",
+            "type": "esriFieldTypeString",
+            "alias": "STATE",
+            "length": 2
+        },
+        {
+            "name": "ZIP5",
+            "type": "esriFieldTypeInteger",
+            "alias": "ZIP5"
+        },
+        {
+            "name": "ZIP4",
+            "type": "esriFieldTypeSmallInteger",
+            "alias": "ZIP4"
+        }
+    ],
+    "features": [
+        {
+            "attributes": {
+                "OBJECTID": 1,
+                "FULLADDR": "2161 GROVE ST",
+                "STATUS": "Retired",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "2161",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GROVE",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80302,
+                "ZIP4": 6608
+            },
+            "geometry": {
+                "x": -11718207.60967088,
+                "y": 4868222.24649607
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 2,
+                "FULLADDR": "3103 BLUFF ST",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "3103",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "BLUFF",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716653.684503676,
+                "y": 4869977.095830509
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 3,
+                "FULLADDR": "521 MAXWELL AVE, UNIT A",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "521",
+                "UNITID": "A",
+                "PREDIR": null,
+                "STREETNAME": "MAXWELL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": 3937
+            },
+            "geometry": {
+                "x": -11720780.777813938,
+                "y": 4869146.620445712
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 4,
+                "FULLADDR": "521 MAXWELL AVE, UNIT B",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "521",
+                "UNITID": "B",
+                "PREDIR": null,
+                "STREETNAME": "MAXWELL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": 3937
+            },
+            "geometry": {
+                "x": -11720780.777813938,
+                "y": 4869146.620445712
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 5,
+                "FULLADDR": "999 CEDAR AVE, UNIT B",
+                "STATUS": "Current",
+                "POINTTYPE": "Unit",
+                "ADDRNUM": "999",
+                "UNITID": "B",
+                "PREDIR": null,
+                "STREETNAME": "CEDAR",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": 3025
+            },
+            "geometry": {
+                "x": -11720240.224406932,
+                "y": 4870032.582962824
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 6,
+                "FULLADDR": "999 CEDAR AVE, UNIT A",
+                "STATUS": "Current",
+                "POINTTYPE": "Unit",
+                "ADDRNUM": "999",
+                "UNITID": "A",
+                "PREDIR": null,
+                "STREETNAME": "CEDAR",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": 3025
+            },
+            "geometry": {
+                "x": -11720240.224406932,
+                "y": 4870032.582962824
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 7,
+                "FULLADDR": "309 29TH ST, UNIT A",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "309",
+                "UNITID": "A",
+                "PREDIR": null,
+                "STREETNAME": "29TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80305,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717275.739654949,
+                "y": 4865429.712144299
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 8,
+                "FULLADDR": "309 29TH ST, UNIT B",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "309",
+                "UNITID": "B",
+                "PREDIR": null,
+                "STREETNAME": "29TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80305,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717275.739654949,
+                "y": 4865429.712144299
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 9,
+                "FULLADDR": "2803 SUNDOWN LN",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2803",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "SUNDOWN",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717300.628897158,
+                "y": 4867455.805794275
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 10,
+                "FULLADDR": "1634 PEARL ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1634",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "PEARL",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719031.458254611,
+                "y": 4868714.166401287
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 11,
+                "FULLADDR": "1321 FOLSOM ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1321",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "FOLSOM",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717906.52547627,
+                "y": 4867519.590835996
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 12,
+                "FULLADDR": "1657 FOLSOM ST",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "1657",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "FOLSOM",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER ",
+                "STATE": "CO",
+                "ZIP5": 80302,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717866.196164658,
+                "y": 4868263.616387255
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 13,
+                "FULLADDR": "1798 CANYON BLVD",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1798",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "CANYON",
+                "STREETSUFFIX": "BLVD",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718804.06141507,
+                "y": 4868438.417679142
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 14,
+                "FULLADDR": "1890 VIOLET AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1890",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "VIOLET",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718937.644828536,
+                "y": 4873873.087906153
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 15,
+                "FULLADDR": "1642 11TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1642",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "11TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719696.398520486,
+                "y": 4867904.1113462215
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 16,
+                "FULLADDR": "3020 WALNUT ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "3020",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "WALNUT",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716726.283142686,
+                "y": 4868846.579661324
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 17,
+                "FULLADDR": "996 30TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "996",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "30TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716711.366295833,
+                "y": 4866676.449578236
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 18,
+                "FULLADDR": "2803 PEARL ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2803",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "PEARL",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717255.665635854,
+                "y": 4869226.939677399
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 19,
+                "FULLADDR": "2800 KALMIA AVE, UNIT B",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "2800",
+                "UNITID": "B",
+                "PREDIR": null,
+                "STREETNAME": "KALMIA",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717192.551328622,
+                "y": 4871486.059808444
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 20,
+                "FULLADDR": "2514 BROADWAY",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2514",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "BROADWAY",
+                "STREETSUFFIX": null,
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719928.722274596,
+                "y": 4869413.208477253
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 21,
+                "FULLADDR": "1358 CANYON BLVD",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1358",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "CANYON ",
+                "STREETSUFFIX": "BLVD",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719389.562951433,
+                "y": 4868300.427010066
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 22,
+                "FULLADDR": "2842 BROADWAY",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2842",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "BROADWAY",
+                "STREETSUFFIX": null,
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719938.407067057,
+                "y": 4869994.261840481
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 23,
+                "FULLADDR": "2615 MAPLETON AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "2615",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "MAPLETON",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717659.760061802,
+                "y": 4869621.575052986
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 24,
+                "FULLADDR": "1959 JOSLYN PL",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "1959",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "JOSLYN",
+                "STREETSUFFIX": "PL",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718810.267884502,
+                "y": 4871466.748351501
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 25,
+                "FULLADDR": "2002 JOSLYN CT",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "2002",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "JOSLYN",
+                "STREETSUFFIX": "CT",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718773.621703528,
+                "y": 4871300.111905909
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 26,
+                "FULLADDR": "2342 PEARL ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2342",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "PEARL",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717994.757500606,
+                "y": 4868989.544846711
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 27,
+                "FULLADDR": "2023 PEARL ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2023",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "PEARL",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718484.12536695,
+                "y": 4868884.472632224
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 28,
+                "FULLADDR": "1019 PEARL ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1019",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "PEARL",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719954.780472212,
+                "y": 4868488.842067152
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 29,
+                "FULLADDR": "3759 COLORADO AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "3759",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "COLORADO",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716125.485158365,
+                "y": 4867046.880171771
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 30,
+                "FULLADDR": "2283 MAPLETON AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2283",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "MAPLETON",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717366.27079497,
+                "y": 4869633.473948013
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 31,
+                "FULLADDR": "825 BROADWAY",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "825",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "BROADWAY",
+                "STREETSUFFIX": null,
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718276.62974804,
+                "y": 4866428.37770641
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 32,
+                "FULLADDR": "751 BROADWAY",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "751",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "BROADWAY",
+                "STREETSUFFIX": null,
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717910.49989427,
+                "y": 4866051.268042287
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 33,
+                "FULLADDR": "3108 KINGS RIDGE BLVD",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "3108",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "KINGS RIDGE",
+                "STREETSUFFIX": "BLVD",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11715205.992901422,
+                "y": 4870479.686398389
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 37,
+                "FULLADDR": "1213 PENNSYLVANIA AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1213",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "PENNSYLVANIA",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719385.166819664,
+                "y": 4867213.1062629
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 39,
+                "FULLADDR": "1103 11TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1103",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "11TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719630.942625377,
+                "y": 4867013.906910284
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 42,
+                "FULLADDR": "1678 28TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1678",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "28TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717288.669246202,
+                "y": 4868327.804055587
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 43,
+                "FULLADDR": "3052 CORONA TRL",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "3052",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "CORONA",
+                "STREETSUFFIX": "TRL",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716777.601470113,
+                "y": 4871010.351249352
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 44,
+                "FULLADDR": "1325 COLLEGE AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1325",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "COLLEGE",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719231.840003772,
+                "y": 4867014.1976217115
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 45,
+                "FULLADDR": "1501 20TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1501",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "20TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718498.144773735,
+                "y": 4867928.031948377
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 46,
+                "FULLADDR": "1702 22ND ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1702",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "22ND",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11718171.544070741,
+                "y": 4868314.722311364
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 47,
+                "FULLADDR": "1824 11TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1824",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "11TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719797.25391122,
+                "y": 4868305.710480067
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 48,
+                "FULLADDR": "2175 REGENT DR",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "2175",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "REGENT",
+                "STREETSUFFIX": "DR",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717504.072442131,
+                "y": 4866495.517815996
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 49,
+                "FULLADDR": "3355 COLORADO AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "3355",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "COLORADO",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716357.704325031,
+                "y": 4867046.025554963
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 50,
+                "FULLADDR": "1206 UNIVERSITY AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1206",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "UNIVERSITY",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719304.442518441,
+                "y": 4867455.14763605
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 52,
+                "FULLADDR": "3322 AIRPORT RD",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "3322",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "AIRPORT",
+                "STREETSUFFIX": "RD",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11714477.406830875,
+                "y": 4871002.500146222
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 54,
+                "FULLADDR": "4774 VALMONT RD",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "4774",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "VALMONT",
+                "STREETSUFFIX": "RD",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11715509.2271314,
+                "y": 4870174.385195148
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 55,
+                "FULLADDR": "5381 STERLING DR",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "5381",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "STERLING",
+                "STREETSUFFIX": "DR",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713903.554783469,
+                "y": 4870126.555467742
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 56,
+                "FULLADDR": "1002 BALSAM AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Utility Asset",
+                "ADDRNUM": "1002",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "BALSAM",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": null,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11720188.480063505,
+                "y": 4869816.144732134
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 57,
+                "FULLADDR": "BLK 4300 13TH ST",
+                "STATUS": "Other",
+                "POINTTYPE": "Block",
+                "ADDRNUM": "4300",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "13TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719820.320208965,
+                "y": 4873751.996921134
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 58,
+                "FULLADDR": "BLK 4300 17TH ST",
+                "STATUS": "Other",
+                "POINTTYPE": "Block",
+                "ADDRNUM": "4300",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "17TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719237.940706579,
+                "y": 4873752.872306491
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 59,
+                "FULLADDR": "3301 ARAPAHOE AVE, UNIT 118",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "3301",
+                "UNITID": "118",
+                "PREDIR": null,
+                "STREETNAME": "ARAPAHOE",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": 1067
+            },
+            "geometry": {
+                "x": -11716298.06547455,
+                "y": 4868176.72034122
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 60,
+                "FULLADDR": "3301 ARAPAHOE AVE, UNIT 103",
+                "STATUS": "Current",
+                "POINTTYPE": "TBD",
+                "ADDRNUM": "3301",
+                "UNITID": "103",
+                "PREDIR": null,
+                "STREETNAME": "ARAPAHOE",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": 1065
+            },
+            "geometry": {
+                "x": -11716325.150196902,
+                "y": 4868182.234546351
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 61,
+                "FULLADDR": "2950 BIXBY LN",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "2950",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "BIXBY",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716932.681290366,
+                "y": 4866246.054837877
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 62,
+                "FULLADDR": "1634 N 63RD ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "1634",
+                "UNITID": null,
+                "PREDIR": "N",
+                "STREETNAME": "63RD",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11711477.110829832,
+                "y": 4868240.601312847
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 63,
+                "FULLADDR": "1726 N 63RD ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "1726",
+                "UNITID": null,
+                "PREDIR": "N",
+                "STREETNAME": "63RD",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11711475.427419353,
+                "y": 4868270.122820453
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 64,
+                "FULLADDR": "4840 N 63RD ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4840",
+                "UNITID": null,
+                "PREDIR": "N",
+                "STREETNAME": "63RD",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11711483.517782303,
+                "y": 4875091.801144292
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 65,
+                "FULLADDR": "4049 N 75TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4049",
+                "UNITID": null,
+                "PREDIR": "N",
+                "STREETNAME": "75TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11708840.030763622,
+                "y": 4873037.8833639305
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 66,
+                "FULLADDR": "3860 FOLSOM ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "3860",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "FOLSOM",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717807.02796763,
+                "y": 4872496.697873363
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 67,
+                "FULLADDR": "3434 N 26TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "3434",
+                "UNITID": null,
+                "PREDIR": "N",
+                "STREETNAME": "26TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11717813.78074799,
+                "y": 4871342.185933631
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 68,
+                "FULLADDR": "637 S BROADWAY",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "637",
+                "UNITID": null,
+                "PREDIR": "S",
+                "STREETNAME": "BROADWAY",
+                "STREETSUFFIX": null,
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80305,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11716376.216230912,
+                "y": 4863495.666434697
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 69,
+                "FULLADDR": "4637 ALMOND LN, UNIT 1",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4637",
+                "UNITID": "1",
+                "PREDIR": null,
+                "STREETNAME": "ALMOND",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712006.54728397,
+                "y": 4874532.789490026
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 70,
+                "FULLADDR": "4645 ALMOND LN, UNIT 3",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4645",
+                "UNITID": "3",
+                "PREDIR": null,
+                "STREETNAME": "ALMOND",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712001.774954563,
+                "y": 4874532.77386013
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 71,
+                "FULLADDR": "4657 ALMOND LN, UNIT 2",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4657",
+                "UNITID": "2",
+                "PREDIR": null,
+                "STREETNAME": "ALMOND",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11711994.616460476,
+                "y": 4874532.750410949
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 72,
+                "FULLADDR": "4661 ALMOND LN, UNIT 3",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4661",
+                "UNITID": "3",
+                "PREDIR": null,
+                "STREETNAME": "ALMOND",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712018.234951058,
+                "y": 4874515.858862461
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 73,
+                "FULLADDR": "4653 ALMOND LN, UNIT 1",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4653",
+                "UNITID": "1",
+                "PREDIR": null,
+                "STREETNAME": "ALMOND",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11711998.991095748,
+                "y": 4874532.764741627
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 74,
+                "FULLADDR": "4649 ALMOND LN, UNIT 4",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4649",
+                "UNITID": "4",
+                "PREDIR": null,
+                "STREETNAME": "ALMOND",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712001.377260447,
+                "y": 4874532.772557537
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 75,
+                "FULLADDR": "4641 ALMOND LN, UNIT 2",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "4641",
+                "UNITID": "2",
+                "PREDIR": null,
+                "STREETNAME": "ALMOND",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712006.149589855,
+                "y": 4874532.788187625
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 76,
+                "FULLADDR": "1203 13TH ST",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "1203",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "13TH",
+                "STREETSUFFIX": "ST",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80302,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719318.246256711,
+                "y": 4867220.795914631
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 77,
+                "FULLADDR": "5924 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5924",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712550.141001832,
+                "y": 4874753.728710359
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 78,
+                "FULLADDR": "5922 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5922",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712551.67630365,
+                "y": 4874773.851856386
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 79,
+                "FULLADDR": "5950 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5950",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712339.680088842,
+                "y": 4874805.289535442
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 80,
+                "FULLADDR": "5920 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5920",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712550.745465681,
+                "y": 4874796.046148429
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 81,
+                "FULLADDR": "6036 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "6036",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712298.842620302,
+                "y": 4874830.546503565
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 82,
+                "FULLADDR": "5906 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5906",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712550.896767864,
+                "y": 4874898.556438375
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 83,
+                "FULLADDR": "5914 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5914",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712539.220805775,
+                "y": 4874850.577141731
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 84,
+                "FULLADDR": "5912 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5912",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712551.08542379,
+                "y": 4874825.767614714
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 85,
+                "FULLADDR": "5916 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5916",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712538.880781813,
+                "y": 4874830.315045991
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 86,
+                "FULLADDR": "5910 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5910",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712551.228995955,
+                "y": 4874847.868555696
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 87,
+                "FULLADDR": "6050 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "6050",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712245.07226988,
+                "y": 4874819.331469452
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 88,
+                "FULLADDR": "6048 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "6048",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712272.327218195,
+                "y": 4874780.516963578
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 89,
+                "FULLADDR": "5908 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5908",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712550.934927158,
+                "y": 4874877.240759422
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 90,
+                "FULLADDR": "5918 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5918",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712539.147703007,
+                "y": 4874808.111553189
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 91,
+                "FULLADDR": "4889 WHITE ROCK CIR",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "4889",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "WHITE ROCK",
+                "STREETSUFFIX": "CIR",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712151.736572333,
+                "y": 4874876.249893897
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 92,
+                "FULLADDR": "6054 GUNBARREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "6054",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "GUNBARREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712231.937416939,
+                "y": 4874881.639610845
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 93,
+                "FULLADDR": "5161 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "5161",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11714055.50103748,
+                "y": 4866655.996699084
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 94,
+                "FULLADDR": "894 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "894",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713928.107205784,
+                "y": 4866504.203515781
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 95,
+                "FULLADDR": "825 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "825",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713914.472766621,
+                "y": 4866219.61640204
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 96,
+                "FULLADDR": "5920 LONGBOW DR, BLDG 2",
+                "STATUS": "Retired",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5920",
+                "UNITID": "2",
+                "PREDIR": null,
+                "STREETNAME": "LONGBOW",
+                "STREETSUFFIX": "DR",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712534.513365006,
+                "y": 4874989.095619804
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 97,
+                "FULLADDR": "5233 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "5233",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713958.281229261,
+                "y": 4866643.131166837
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 98,
+                "FULLADDR": "891 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "891",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713967.302146314,
+                "y": 4866389.029088049
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 99,
+                "FULLADDR": "720 S LASHLEY LN",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "720",
+                "UNITID": null,
+                "PREDIR": "S",
+                "STREETNAME": "LASHLEY",
+                "STREETSUFFIX": "LN",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80305,
+                "ZIP4": 5921
+            },
+            "geometry": {
+                "x": -11716048.131673843,
+                "y": 4863524.279869349
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 100,
+                "FULLADDR": "803 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "803",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713866.791738842,
+                "y": 4866109.403827801
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 101,
+                "FULLADDR": "1235 LINDEN AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "1235",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "LINDEN",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719846.10515466,
+                "y": 4871969.610528089
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 102,
+                "FULLADDR": "5920 LONGBOW DR, BLDG 3",
+                "STATUS": "Retired",
+                "POINTTYPE": "Building",
+                "ADDRNUM": "5920",
+                "UNITID": "3",
+                "PREDIR": null,
+                "STREETNAME": "LONGBOW",
+                "STREETSUFFIX": "DR",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80301,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11712392.969351176,
+                "y": 4874987.099713621
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 103,
+                "FULLADDR": "818 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "818",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713834.991572695,
+                "y": 4866222.3133660965
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 104,
+                "FULLADDR": "842 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "842",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713853.628314173,
+                "y": 4866300.113911455
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 105,
+                "FULLADDR": "890 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "890",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713908.69370277,
+                "y": 4866452.729493087
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 106,
+                "FULLADDR": "833 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "833",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": 2841
+            },
+            "geometry": {
+                "x": -11713924.998711498,
+                "y": 4866253.508582993
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 107,
+                "FULLADDR": "864 E LAUREL AVE",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "864",
+                "UNITID": null,
+                "PREDIR": "E",
+                "STREETNAME": "LAUREL",
+                "STREETSUFFIX": "AVE",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80303,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11713862.749210946,
+                "y": 4866338.589913706
+            }
+        },
+        {
+            "attributes": {
+                "OBJECTID": 108,
+                "FULLADDR": "1605 LINDEN DR",
+                "STATUS": "Current",
+                "POINTTYPE": "Parcel",
+                "ADDRNUM": "1605",
+                "UNITID": null,
+                "PREDIR": null,
+                "STREETNAME": "LINDEN",
+                "STREETSUFFIX": "DR",
+                "POSTDIR": null,
+                "CITY": "BOULDER",
+                "STATE": "CO",
+                "ZIP5": 80304,
+                "ZIP4": null
+            },
+            "geometry": {
+                "x": -11719411.651033536,
+                "y": 4871962.536974447
+            }
+        }
+    ],
+    "exceededTransferLimit": true
+}
