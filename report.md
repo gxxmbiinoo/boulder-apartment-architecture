@@ -7,6 +7,7 @@ Institution: University of Colorado Boulder
 
 Repository: [github.com/gxxmbiinoo/boulder-apartment-architecture](http://github.com/gxxmbiinoo/boulder-apartment-architecture)
 
+
 **Summary**  
 Between 2010 and 2025, building permits for apartments and homes in Boulder, Colorado experienced a significant decline in permits after 2020 and a sharp increase in project cost. Using 15,391 cleaned building permit records from the City of Boulder Open Data Portal (Construction\_Permits.csv), this report examines building activity, project cost, and permit types over three 5-year periods: 2010–2014, 2015–2019, and 2020–2025.
 
@@ -18,12 +19,16 @@ Expensive Construction Despite Declining Permit Numbers: Despite a decline in pe
 
 Permit Type Matters: When looking at the breakdown of 15,391 permit records by PermitType, standalone Building Permit \- Multifamily filings (\~600+) coexist with thousands of trade and single-family permits such as electrical, mechanical, plumbing, single-family dwelling, and roof replacement permits. Isolating apartment building permits from trade filings is necessary when estimating apartment housing construction growth.
 
+
+
 **1\. Introduction & Background**  
 **1.1 Housing and Building in Boulder, Colorado**
 
 Boulder sits in an unusual position when it comes to urban development. On one side, the city is surrounded by mountain peaks and on all other sides, there are the city's Open Space and Mountain Parks. The limited availability of land coupled with strong demand for residential property created by the University of Colorado Boulder, federal research labs, and local technology firms makes the city's zoning regulations, maximum heights and minimum parking requirements, and affordable housing programs a central determinant of construction.
 
 Each time a developer applies for building permits to construct an apartment building or a homeowner upgrades his/her home, developers must apply for permits with the city. These records accumulate over time and allow researchers to trace a factual pattern of building spikes, downturns, and cost of projects throughout the 16-year period.
+
+
 
 **1.2 Research Question & Who Cares**
 
@@ -37,6 +42,8 @@ Data Scientists & Urban Researchers: Investigating city permit data reveals why 
 
 Local Renters, Residents & Builders: Understanding that the number of permits fell while the cost doubled after 2020 helps to explain the difficulty of new apartments construction.
 
+
+
 **2\. Data Collection & Cleaning Process**  
 **2.1 Why I Switched the Data Source**  
 Initially (collect.py), I tried to collect permit records from the City of Boulder GIS AddressPoints web service (\[https\://gis.bouldercolorado.gov/\](https\://gis.bouldercolorado.gov/)). Unfortunately, this source faced two major limitations:
@@ -46,6 +53,8 @@ Incomplete data: The endpoint provided incomplete sample with only 10 rows while
 Lack of dates and project sizes: Address point records included only street addresses, coordinates, and unit numbers (FULLADDR, STREETNAME, UNITID); thus, the records could not provide a timeline and size of projects constructed in Boulder between 2010 and 2025\.
 
 To solve the issue, I had to use the official City of Boulder Open Data Construction Permits file (Construction\_Permits.csv). The raw file includes 338,104 total permit records across 38 columns with all construction activities performed in the city.
+
+
 
 **2.2 Core Variables (columns) Used in the Analysis**  
 Among 38 raw columns available in Construction\_Permits.csv, including permit IDs (PermitID, PermitNum), dates (AppliedDate, IssuedDate, CompletedDate), addresses (OriginalAddress, OriginalZip), permit types (PermitType, PermitWorkType), housing unit counts (NewHousingUnits, AffordableHousingUnits), and cost estimates (EstProjectCost), cleaning script selected and prepared six core variables for further investigation:
@@ -62,6 +71,8 @@ Description (Raw, Text): Brief description of the project used to filter residen
 
 EstProjectCost (Raw/Cleaned, Dollar Amount): Cost of project extracted from the record and stripped of dollar signs (\$) and commas.
 
+
+
 **2.3 Cleaning Steps (clean.py)**  
 In order to create a 15,391-row cleaned dataset (data/cleaned\_permits.csv) from the raw 338,104-row dataset (data/Construction\_Permits.csv), the following four major steps were taken by clean.py script:
 
@@ -73,10 +84,14 @@ Grouping Into Five-Year Eras: In order to simplify the interpretation of major t
 
 Cleaning Dollar Amounts Without Loss of Rows: EstProjectCost included dollar signs (\$), commas, and some empty values. The script removed symbols and converted valid values to numbers without losing any rows with empty estimation of the cost; hence, I had a full set of 15,391 permits.
 
+
+
 **2.4 Repository Setup, Ethics & Data Limitations**  
 In order to keep the repository clear and efficient, I decided to exclude oversized raw file (data/Construction\_Permits.csv, 338,104 rows) and temporary Jupyter notebook checkpoint folders (.ipynb\_checkpoints/) using .gitignore file. All Python scripts (clean.py, analysis.ipynb), the cleaned dataset (data/cleaned\_permits.csv), and both final charts (data/viz1\_annual\_permits\_scale.png and data/viz2\_era\_and\_categories.png) are kept in the repository to allow anyone reproduce the process.
 
 Ethically, all records are public filings with no personal information about tenants or residents. It is also important to note that issuing a building permit indicates the approved plans and the estimate of the project cost at the moment of issuance, not the completion, appearance of the building, or the rent price.
+
+
 
 **3\. Data Interpretation (findings & visualization)**  
 Analyzing all 15,391 cleaned permit records from 2010 to 2025, one can trace the evolution of building permits and cost of projects in Boulder.
@@ -92,6 +107,8 @@ The first chart compares the number of permits issued in the year (bars) with me
 
 The combination of decline in permit numbers and simultaneous increase in cost is an indicator of real-life issues: post-2020 inflation, increase in the prices of materials, labor, and interest rates, as well as shift from frequent upgrades and maintenance to larger-scale projects.
 
+
+
 **3.2 Five-Year Eras and Permit Categories (viz2\_era\_and\_categories.png)**  
 The second chart provides a breakdown of records by 5-year era (2010-2014, 2015-2019, 2020-2025) and lists most common permit types:
 
@@ -100,6 +117,8 @@ Dominance of 2015-2019 Era: Grouping permits in the 5-year periods clearly shows
 Multi-Family Building Permits vs. Trade Permits: Breaking down records into permit types highlights a very important fact. There are \~600+ records of standalone Building Permit \- Multifamily filings while the largest categories in the dataset include trade and single-family permits \- Electrical, Mechanical, Plumbing, Single Family Detached Dwelling, and Roofing Replacement.
 
 In practice, constructing an apartment building means applying for a standalone Building Permit \- Multifamily as well as electrical, mechanical, and plumbing permits, while individual houses produce thousands of standalone permits in the course of 15 years. When someone considers all 15,391 records as brand-new apartment buildings, they overestimate the amount of multi-family housing construction significantly. Therefore, separating permit categories is critical to understand how much new apartments were really constructed.
+
+
 
 **4\. General Finding: Summary of the Analysis**  
 Combining all the visualizations and figures above, one may conclude about building and apartment constructions in Boulder from 2010 to 2025\.
@@ -112,10 +131,14 @@ Total Number of Permits Does Not Provide Complete Picture: A high number of tota
 
 Permit Categories Need to Be Separated: In order to estimate the growth of apartment supply in Boulder, it is critical to track separately Building Permit \- Multifamily permits and associated unit count (NewHousingUnits, AffordableHousingUnits).
 
+
+
 **5\. Surprises, Data Limitations & Next Steps**  
 How Sharply Permits Dropped After 2020: While a temporary slowdown of permits in 2020 was expected due to the pandemic, the number of permits has remained low all the way through 2023-2025 while median project cost increased to nearly \$22,000 in 2023\.
 
 How Many Trade Permits Were in Residential Permits: Filtering the municipal permits by residential construction included thousands of electrical, mechanical, plumbing, and roof permits in addition to apartment-building permits, showing the frequency of maintenance and electrification in existing Boulder homes.
+
+
 
 **5.2 Data Limitations**  
 No Building Height & Design Information: While Construction\_Permits.csv includes information on cost, descriptions, and permit type of projects, it does not provide any information on height and architectural design of the buildings.
@@ -123,6 +146,8 @@ No Building Height & Design Information: While Construction\_Permits.csv include
 Estimated Cost vs. Final Price: EstProjectCost is an estimate of the cost of project made at the time of issuing a permit, not the final bill and not the price of rent.
 
 Uneven Unit Count & Square Footage Fields: Although the raw file with 38 columns includes AddedSqFt, RemodeledSqFt, NewHousingUnits, and AffordableHousingUnits fields, they are mostly empty in trade permits, making EstProjectCost and PermitType the best tools for comparison.
+
+
 
 **5.3 Next Steps**  
 There are several options to improve the project:
