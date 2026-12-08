@@ -129,7 +129,7 @@ Thus, there are two main conclusions for city planners and researchers:
 
 Total Number of Permits Does Not Provide Complete Picture: A high number of total permits does not mean hundreds of new apartment buildings are being constructed because of the presence of thousands of electrical, plumbing, and roofing permits in the total pool of permits.
 
-Permit Categories Need to Be Separated: In order to estimate the growth of apartment supply in Boulder, it is critical to track separately Building Permit \- Multifamily permits and associated unit count (NewHousingUnits, AffordableHousingUnits).
+Permit Categories Need to Be Separated: In order to estimate the growth of apartment supply in Boulder, it is critical to track separately Building Permit, Multifamily permits and associated unit count (NewHousingUnits, AffordableHousingUnits).
 
 
 
@@ -152,7 +152,7 @@ Uneven Unit Count & Square Footage Fields: Although the raw file with 38 columns
 **5.3 Next Steps**  
 There are several options to improve the project:
 
-Focus on 600+ Multi-Family Permits: Filter out Building Permit \- Multifamily and match their parcel IDs (BOCOPIN / COBPIN) with Boulder County property records to estimate building heights, square footage, and apartment units added.
+Focus on 600+ Multi-Family Permits: Filter out Building Permit, Multifamily and match their parcel IDs (BOCOPIN / COBPIN) with Boulder County property records to estimate building heights, square footage, and apartment units added.
 
 Mapping of Apartment Location: Use the OriginalAddress locations to plot them on the map and reveal corridors in Boulder (e.g., 28th Street, 30th Street, Canyon Boulevard, Boulder Junction) where the largest number of multifamily buildings was built during each of the five-year eras.
 
