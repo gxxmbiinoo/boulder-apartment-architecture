@@ -24,9 +24,9 @@ Permit Type Matters: When looking at the breakdown of 15,391 permit records by P
 **1\. Introduction & Background**  
 **1.1 Housing and Building in Boulder, Colorado**
 
-Boulder sits in an unusual position when it comes to urban development. On one side, the city is surrounded by mountain peaks and on all other sides, there are the city's Open Space and Mountain Parks. The limited availability of land coupled with strong demand for residential property created by the University of Colorado Boulder, federal research labs, and local technology firms makes the city's zoning regulations, maximum heights and minimum parking requirements, and affordable housing programs a central determinant of construction.
+Boulder sits in an unique place in urban development. On one hand, the city is surrounded by mountains and on all other sides, there are the city's Open Space and Mountain Parks. This limited availability of land along with with strong demand for residential property created by the University of Colorado Boulder, federal research labs, and local technology firms makes the city's zoning regulations, maximum heights and minimum parking requirements, and affordable housing programs a central determinant of construction.
 
-Each time a developer applies for building permits to construct an apartment building or a homeowner upgrades his/her home, developers must apply for permits with the city. These records accumulate over time and allow researchers to trace a factual pattern of building spikes, downturns, and cost of projects throughout the 16-year period.
+Each time any developer applies for building permits to construct an apartment building or a homeowner upgrades his/her home, they must apply for the permits with the city. These records grow over time and allow researchers to trace a pattern of building spikes, downturns, and cost of projects throughout the 16-year period.
 
 
 
