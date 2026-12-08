@@ -15,7 +15,7 @@ Three key trends emerge from the data:
 
 Cycle of Building Permits: Building permits rose rapidly after 2014 and peaked between 2015 and 2019 with more than 8,200 permits issued overall and over 1,750 permits in 2017 and 2018\. In 2023-2025, permit numbers declined sharply to 220-320 permits per year.
 
-Expensive Construction Despite Declining Permit Numbers: Despite a decline in permit filings after 2020, the median cost of the project more than doubled. Pre-2020, the median cost of project remained stable at $5,000-$ 10,000; in 2023, however, it reached almost \$22,000. The data indicates a significant increase in construction expenses.
+Expensive Construction Despite Declining Permit Numbers: Despite a decline in permit filings after 2020, the median cost of the project more than doubled. Pre-2020, the median cost of project remained stable at $5,000 to $ 10,000; in 2023, however, it reached almost \$22,000. The data indicates a significant increase in construction expenses.
 
 Permit Type Matters: When looking at the breakdown of 15,391 permit records by PermitType, standalone Building Permit \- Multifamily filings (\~600+) coexist with thousands of trade and single-family permits such as electrical, mechanical, plumbing, single-family dwelling, and roof replacement permits. Isolating apartment building permits from trade filings is necessary when estimating apartment housing construction growth.
 
